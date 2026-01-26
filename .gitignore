@@ -1,0 +1,11 @@
+# Dependencies and build output
+.env
+vendor/
+*.log
+uploads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
