@@ -80,3 +80,19 @@ admin_dashboard.css / admin_login.css / admin_login.js -> styles and scripts
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Documentation Index
+
+| Document | Description |
+| --- | --- |
+| [docs/SETUP.md](docs/SETUP.md) | Local setup and installation |
+| [docs/USAGE.md](docs/USAGE.md) | Usage walkthrough and examples |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architecture and data flow |
+| [docs/CONFIGURATION.md](docs/CONFIGURATION.md) | Configuration reference |
+| [docs/TESTING.md](docs/TESTING.md) | Testing guide |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Deployment guide |
+| [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Common issues and fixes |
+| [docs/FAQ.md](docs/FAQ.md) | Frequently asked questions |
+| [docs/ROADMAP.md](docs/ROADMAP.md) | Project roadmap |
+| [CHANGELOG.md](CHANGELOG.md) | Changelog |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contributing guidelines |
